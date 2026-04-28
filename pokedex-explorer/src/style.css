@@ -1,0 +1,211 @@
+/* Algemene stijl */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #e3350d;
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+header input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  font-size: 14px;
+  width: 250px;
+}
+
+header button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background: white;
+  color: #e3350d;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Filter balk */
+#filters {
+  display: flex;
+  gap: 12px;
+  padding: 16px 24px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+#filters select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* Pokémon grid */
+#pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  padding: 24px;
+}
+
+/* Pokémon kaart */
+.pokemon-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-4px);
+}
+
+.pokemon-card img {
+  width: 96px;
+  height: 96px;
+}
+
+.pokemon-card h3 {
+  font-size: 14px;
+  text-transform: capitalize;
+  margin: 8px 0 4px;
+}
+
+.pokemon-card p {
+  font-size: 12px;
+  color: #666;
+  margin: 2px 0;
+}
+
+.fav-btn {
+  margin-top: 8px;
+  padding: 4px 12px;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.fav-btn:hover {
+  background: #ffd700;
+}
+
+/* Favorieten sectie */
+#favorites-section {
+  padding: 24px;
+  background: #fff8e1;
+  border-top: 2px solid #ffd700;
+}
+
+#favorites-section h2 {
+  margin-bottom: 16px;
+}
+
+#favorites-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Modal */
+.hidden {
+  display: none !important;
+}
+
+#modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#modal-content {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  width: 400px;
+  position: relative;
+}
+
+#modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Dark mode */
+body.dark {
+  background-color: #1a1a2e;
+  color: #eee;
+}
+
+body.dark header {
+  background-color: #16213e;
+}
+
+body.dark #filters {
+  background-color: #16213e;
+  border-color: #333;
+}
+
+body.dark #filters select {
+  background-color: #0f3460;
+  color: #eee;
+  border-color: #444;
+}
+
+body.dark .pokemon-card {
+  background-color: #16213e;
+  color: #eee;
+}
+
+body.dark .pokemon-card p {
+  color: #aaa;
+}
+
+body.dark .fav-btn {
+  background-color: #0f3460;
+  color: #eee;
+}
+
+body.dark #favorites-section {
+  background-color: #16213e;
+  border-color: #444;
+}
+
+body.dark #modal-content {
+  background-color: #16213e;
+  color: #eee;
+}

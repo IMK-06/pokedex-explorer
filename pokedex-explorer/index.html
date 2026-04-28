@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokéDex Explorer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+
+    <!-- HEADER -->
+    <header>
+      <h1>🔴 PokéDex Explorer</h1>
+      <input type="text" id="search" placeholder="Zoek een Pokémon..." />
+      <button id="theme-toggle">🌙 Dark mode</button>
+    </header>
+
+    <!-- FILTER BAR -->
+    <section id="filters">
+      <select id="type-filter">
+        <option value="">Alle types</option>
+        <option value="fire">Fire</option>
+        <option value="water">Water</option>
+        <option value="grass">Grass</option>
+        <option value="electric">Electric</option>
+        <option value="psychic">Psychic</option>
+        <option value="normal">Normal</option>
+      </select>
+
+      <select id="sort-select">
+        <option value="id">Sorteer op ID</option>
+        <option value="name">Sorteer op naam</option>
+        <option value="hp">Sorteer op HP</option>
+        <option value="attack">Sorteer op Attack</option>
+        <option value="defense">Sorteer op Defense</option>
+        <option value="overall">Sorteer op Overall Strength</option>
+      </select>
+    </section>
+
+    <!-- POKÉMON GRID -->
+    <main id="pokemon-grid">
+    </main>
+
+    <!-- FAVORIETEN -->
+    <section id="favorites-section">
+      <h2>⭐ Mijn Favorieten</h2>
+      <div id="favorites-grid"></div>
+    </section>
+
+    <!-- MODAL -->
+    <div id="modal" class="hidden">
+      <div id="modal-content">
+        <button id="modal-close">✕</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
